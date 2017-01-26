@@ -60,10 +60,10 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 |Asiakasprofiili|Tehtävä|Muuta|
 |:-: | :-: | :-: |
 | [Asiakasprofiili-1](profiili1) | Helppo opiskelija | |
-| [Asiakasprofiili-2]() | Vaikea opiskelija | |
-| [Asiakasprofiili-3]() | Vertaisopiskelija | |
-| [Asiakasprofiili-4]() | Ohjaaja | |
-| [Asiakasprofiili-5]() | Työn tilaaja | |
+| [Asiakasprofiili-2](profiili2) | Vaikea opiskelija | |
+| [Asiakasprofiili-3](profiili3) | Vertaisopiskelija | |
+| [Asiakasprofiili-4](profiili4) | Ohjaaja | |
+| [Asiakasprofiili-5](profiili5) | Työn tilaaja | |
 
 ## Sidosryhmäkuva (Stakeholder map)
 
