@@ -58,11 +58,12 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 |Asiakasprofiili|Tehtävä|Muuta|
-|* [Asiakasprofiili 1](profiili1)|||
-|* [Asiakasprofiili 1]()|||
-|* [Asiakasprofiili 1]()|||
-|* [Asiakasprofiili 1]()|||
-|* [Asiakasprofiili 1]()|||
+|:-: | :-: | :-: |
+| [Asiakasprofiili-1](profiili1) | Helppo opiskelija | |
+| [Asiakasprofiili-2]() | Vaikea opiskelija | |
+| [Asiakasprofiili-3]() | Vertaisopiskelija | |
+| [Asiakasprofiili-4]() | Ohjaaja | |
+| [Asiakasprofiili-5]() | Työn tilaaja | |
 
 ## Sidosryhmäkuva (Stakeholder map)
 
