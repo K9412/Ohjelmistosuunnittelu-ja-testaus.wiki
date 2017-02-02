@@ -49,10 +49,7 @@
 
 ## Asiakaspolku (Customer Journey)
 
-
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
+![](http://i.imgur.com/9B9TUMy.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
