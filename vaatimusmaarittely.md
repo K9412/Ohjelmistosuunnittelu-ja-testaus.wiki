@@ -44,23 +44,21 @@
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
-
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Palvelun tulee lähettää opiskelijan sähköpostiin linkki arviointilomakkeeseen | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Palvelun pitää toimia yleisimmillä web-selaimilla | Mikä osa-alue | Kuka vastaa | 
+| REQ003 | Palvelun olisi hyvä toimia Android ja iOS puhelimilla | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
-
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+Vain opinnäytetyön tekijän tulee päästä käsiksi hänelle osoitettuun arviointilomakkeeseen. Varmistetaan sähköpostissa mukana tulevalla salasanalla.
 
 ### Suorituskyky? (Performance)
 
