@@ -48,13 +48,13 @@
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Palvelun tulee lähettää opiskelijan sähköpostiin linkki arviointilomakkeeseen | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vain opinnäytetyön tekijän tulee päästä käsiksi hänelle osoitettuun arviointilomakkeeseen. Varmistetaan sähköpostissa mukana tulevalla salasanalla | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Palvelun pitää toimia yleisimmillä web-selaimilla | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Palvelun olisi hyvä toimia Android ja iOS puhelimilla | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| REQ001 | Palvelun tulee lähettää opiskelijan sähköpostiin linkki arviointilomakkeeseen | Mikä osa-alue |
+| REQ002 | Vain opinnäytetyön tekijän tulee päästä käsiksi hänelle osoitettuun arviointilomakkeeseen. Varmistetaan sähköpostissa mukana tulevalla salasanalla | Mikä osa-alue |
+| REQ003 | Palvelun pitää toimia yleisimmillä web-selaimilla | Mikä osa-alue |
+| REQ004 | Palvelun olisi hyvä toimia Android ja iOS puhelimilla | Mikä osa-alue |
+| REQ005 | Vaatimus? | Mikä osa-alue |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
