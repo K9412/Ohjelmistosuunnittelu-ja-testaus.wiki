@@ -29,7 +29,7 @@
 
 ## Asiakaspolku (Customer Journey)
 
-![](http://i.imgur.com/9B9TUMy.png)
+![](http://i.imgur.com/BoS64Jk.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
