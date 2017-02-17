@@ -2,14 +2,19 @@
 
 ## Johdatus
 
+Tehtävänä on suunnitella JAMKin opinnäytetyön arviointiprosessin digitalisointia. Asiakas Karo Saharinen haluaa, että palvelu tekisi opinnäytetöiden arviointiprosessista helpompaa ja nopeampaa.
+
 ### Palvelukuvaus
 
+Palvelu helpottaa opinnäytetyön palauttamista ja arviointia. Palvelu toteutetaan nettisivun muodossa. Nettisivulla on opinnäytetyön palauttamista ja arviointia helpottavia ominaisuuksia. Opiskelijan näkökulmasta kaikki opinnäytetyöhön liittyvä tehtäisiin kyseisellä sivulla. Opiskelija lähettää sivulla aihe-ehdotuksen, itse työn ja lopuksi vielä itsearvioinnin, kun työ on valmis. Työ pitää lähettää sivulle esi-arviointiin, ennenkuin se menee lopulliseen arviointiin. Esi-arviointia toistetaan niin kauan, kunnes ohjaajat ovat tulokseen tyytyväisiä.
 
 ### Vaatimusmäärittelytyön tilaaja
 
+Narsu ja Paavo, Ohjelmistokehitys ja testaus kurssilla.
 
 ### Vaatimusmäärittelyn toimittaja
 
+Jusa Myrskog, JAMK opiskelija.
 
 ## Asiakastarina
 
