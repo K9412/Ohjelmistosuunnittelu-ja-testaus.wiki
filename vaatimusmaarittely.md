@@ -50,11 +50,11 @@
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Palvelu avaa opiskelijatunnukselle arviointilomakkeen kun opinnäytetyö on merkitty palautetuksi valvojan toimesta | Mikä osa-alue |
-| REQ002 | Palvelun tulee lähettää opiskelijan sähköpostiin linkki arviointilomakkeeseen | Mikä osa-alue |
-| REQ003 | Vain opinnäytetyön tekijän tulee päästä käsiksi hänelle osoitettuun arviointilomakkeeseen. Varmistetaan sähköpostissa mukana tulevalla salasanalla tai asio-kirjautumisella | Mikä osa-alue |
-| REQ004 | Palvelun pitää toimia yleisimmillä web-selaimilla | Mikä osa-alue |
-| REQ005 | Palvelun olisi hyvä toimia Android ja iOS puhelimilla | Mikä osa-alue |
+| REQ001 |  | Mikä osa-alue |
+| REQ002 |  | Mikä osa-alue |
+| REQ003 |  | Mikä osa-alue |
+| REQ004 |  | Mikä osa-alue |
+| REQ005 |  | Mikä osa-alue |
 
 
 
