@@ -43,8 +43,8 @@ Jusa Myrskog, JAMK opiskelija.
 | GENREQ001 | Helppokäyttöisyys | Suunnittelu | UI-Suunnittelija | 
 | GENREQ002 | Toimivuus | Suunnittelu | Koodari | 
 | GENREQ003 | Kielet Englanti/Suomi/Ruotsi | Käännökset | Kääntäjä | 
-| GENREQ004 | Tietoturvallisuus | Tietoturva | Tietoturva-vastaaja | 
-| GENREQ005 | Opinnäytetöiden käsittely | Tietokannat | Koodari | 
+| GENREQ004 | Tietoturvallisuus | Tietoturva | Tietoturva-vastaava | 
+| GENREQ005 | Opinnäytetöiden käsittely | Tietokannat | Tietokanta-admin | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
