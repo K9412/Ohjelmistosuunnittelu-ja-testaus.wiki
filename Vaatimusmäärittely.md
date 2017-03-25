@@ -66,6 +66,9 @@ Jusa Myrskog, JAMK opiskelija.
 | REQ003 | Palvelussa tulee voida lähettää opiskelijalle palautetta ja arvioita | Suunnittelu |
 | REQ004 | Palvelun tulee voida vastaanottaa opinnäytetyön aihe-ehdotuksia | Suunnittelu |
 | REQ005 | Palvelun tulee tunnistaa Optiman kirjautuminen | Suunnittelu |
+| REQ006 | Palvelun tulee ilmoittaa ohjaajille saapuneista opinnäytetöistä | Suunnittelu |
+| REQ007 | Palvelun tulee ilmoittaa koulutusvastaavalle saapuneista aihe-ehdotuksista | Suunnittelu |
+| REQ008 | Palvelun tulee ilmoittaa opinnäytetyöhön liitetyille tahoille, kun heidän arvioita opinnäytetyöstä tarvitaan | Suunnittelu |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
