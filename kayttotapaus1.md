@@ -2,7 +2,7 @@
 
 Käyttäjä lähettää JAMK-opinnäytetyö sivulle opinnäytetyönsä aihe-ehdotuksen.
 
-###Laatija 
+### Laatija 
   * Jusa Myrskog
   * 25.3.2017 / 1.0
   * Aihe-ehdotuksen tekoprosessi
