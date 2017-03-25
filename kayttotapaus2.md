@@ -14,16 +14,15 @@ Käyttäjä uploadaa JAMK-opinnäytetyösivulle oman opinnäytetyönsä
 
 ### Esitiedot/ehdot	
 
-  * Opiskelija on tullut JAMK-opinnäytetyö sivustolle Optiman työtilasta ja valinnut opinnäytetyön aihe-ehdotuksen tekemisen.
+  * Opiskelija on tullut JAMK-opinnäytetyösivulle Optiman työtilasta ja valinnut opinnäytetyönsä uploadaamisen.
 
 ### Käyttötapauksen kuvaus
 
-1. Opiskelija valitsee aihe-ehdotuksen lähetyksen
-2. Opiskelijalle avautuu tyhjä lomake
-3. Opiskelija täyttää ja lähettää lomakkeen
-4. Järjestelmä tallentaa aihe-ehdotuksen (P1)
-5. Järjestelmä lähettää aihe-ehdotuksen koulutusvastaavalle
-6. Järjestelmä ilmoittaa opiskelijalle, että aihe-ehdotus on lähetetty
+1. Opiskelija valitsee opinnäytetyön palauttamisen
+2. Opiskelija uploadaa opinnäytetyönsä järjestelmään
+3. Järjestelmä tallentaa opinnäytetyön (P1)
+4. Järjestelmä lähettää ohjaajille ilmoituksen saapuneesta opinnäytetyöstä
+5. Järjestelmä ilmoittaa opiskelijalle onnistuneesta uploadauksesta.
 
 ### Poikkeukset
  
@@ -31,7 +30,7 @@ Käyttäjä uploadaa JAMK-opinnäytetyösivulle oman opinnäytetyönsä
 	
 ### Lopputulos	
 
-Opiskelija on lähettänyt aihe-ehdotuksensa ja jää odottamaan hyväksytty/hylätty -päätöstä.
+Opiskelija on lähettänyt opinnäytetyönsä esi-arviointia varten ja saa ohjaajilta palautetta.
 
 ### Käyttötiheys
 
