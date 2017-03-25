@@ -20,13 +20,13 @@ Jusa Myrskog, JAMK opiskelija.
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-|Asiakasprofiili|Tehtävä|Muuta|
-|:-: | :-: | :-: |
-| [Asiakasprofiili-1](profiili1) | Helppo opiskelija | |
-| [Asiakasprofiili-2](profiili2) | Vaikea opiskelija | |
-| [Asiakasprofiili-3](profiili3) | Vertaisopiskelija | |
-| [Asiakasprofiili-4](profiili4) | Ohjaaja | |
-| [Asiakasprofiili-5](profiili5) | Työn tilaaja | |
+|Asiakasprofiili|Tehtävä|
+|:-: |
+| [Helppo opiskelija](profiili1) |
+| [Vaikea opiskelija](profiili2) |
+| [Vertaisopiskelija](profiili3) |
+| [Ohjaaja](profiili4) |
+| [Työn tilaaja](profiili5) |
 
 ## Sidosryhmäkuva (Stakeholder map)
 
