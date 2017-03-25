@@ -49,7 +49,7 @@ Jusa Myrskog, JAMK opiskelija.
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+![](http://i.imgur.com/c8PCDXd.jpg)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
