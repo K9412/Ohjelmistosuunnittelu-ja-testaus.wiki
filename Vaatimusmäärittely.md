@@ -51,6 +51,10 @@ Jusa Myrskog, JAMK opiskelija.
 
 ![](http://i.imgur.com/c8PCDXd.jpg)
 
+[Aihe-ehdotuksen lähetys](kayttotapaus1)
+[Opinnäytetyön uploadaus](kayttotapaus2)
+[Opinnäytetyön arviointi](kayttotapaus3)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria |
