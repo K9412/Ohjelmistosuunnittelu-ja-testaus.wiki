@@ -10,4 +10,4 @@ Tämä on harjoitustyön etusivu
 
 * K9412
 * Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Linkki vaatimusmäärittelyyn](https://github.com/K9412/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely)
