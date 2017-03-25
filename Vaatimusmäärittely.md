@@ -100,10 +100,12 @@ Jusa Myrskog, JAMK opiskelija.
 
 ## Palvelu MockUp-prototyyppi
 
-[Etusivunäkymä](sivu1)
-[Etusivunäkymä](sivu1)
-[Etusivunäkymä](sivu1)
-
+| Näkymä 
+|:-:|
+| [Etusivunäkymä](sivu1) |
+| [Ensimmäinen aihe-ehdotus](sivu2) |
+| [Aihe-ehdotuksen tekeminen](sivu3) |
+| [Aihe-ehdotus hyväksytty](sivu4) |
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
