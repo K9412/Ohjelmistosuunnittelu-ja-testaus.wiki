@@ -40,11 +40,11 @@ Jusa Myrskog, JAMK opiskelija.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Helppokäyttöisyys | Suunnittelu | UI-Suunnittelija | 
+| GENREQ002 | Toimivuus | Suunnittelu | Koodari | 
+| GENREQ003 | Kielet Englanti/Suomi/Ruotsi | Käännökset | Kääntäjä | 
+| GENREQ004 | Tietoturvallisuus | Tietoturva | Tietoturva-vastaaja | 
+| GENREQ005 | Opinnäytetöiden käsittely | Tietokannat | Koodari | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
