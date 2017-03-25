@@ -10,7 +10,7 @@ Käyttäjä lähettää JAMK-opinnäytetyö sivulle opinnäytetyönsä aihe-ehdo
 ### Käyttäjäroolit
 
   * rooli 1	Opiskelija - Luku- ja kirjoitusoikeudet
-  * rooli 2	Ohjaaja - Luku- ja kirjoitusoikeudet
+  * rooli 2	Koulutusvastaava - Luku- ja kirjoitusoikeudet
 
 ### Esitiedot/ehdot	
 
