@@ -100,8 +100,9 @@ Jusa Myrskog, JAMK opiskelija.
 
 ## Palvelu MockUp-prototyyppi
 
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+[Etusivunäkymä](sivu1)
+[Etusivunäkymä](sivu1)
+[Etusivunäkymä](sivu1)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
