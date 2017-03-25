@@ -61,13 +61,11 @@ Jusa Myrskog, JAMK opiskelija.
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
-| REQ001 |  | Mikä osa-alue |
-| REQ002 |  | Mikä osa-alue |
-| REQ003 |  | Mikä osa-alue |
-| REQ004 |  | Mikä osa-alue |
-| REQ005 |  | Mikä osa-alue |
-
-
+| REQ001 | Palvelun tulee toimia yleisimmillä web-selaimilla | Suunnittelu |
+| REQ002 | Palvelun tulee voida vastaanottaa opinnäytetöitä | Suunnittelu |
+| REQ003 | Palvelussa tulee voida lähettää opiskelijalle palautetta ja arvioita | Suunnittelu |
+| REQ004 | Palvelun tulee voida vastaanottaa opinnäytetyön aihe-ehdotuksia | Suunnittelu |
+| REQ005 | Palvelun tulee tunnistaa Optiman kirjautuminen | Suunnittelu |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
