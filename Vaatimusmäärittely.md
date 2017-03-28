@@ -111,6 +111,6 @@ Jusa Myrskog, JAMK opiskelija.
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Itsearviointi](ominaisuus1) | | |
-| [Aihe-ehdotuksen lähetys](ominaisuus2) | | |
-| [Palautteet ohjaajilta](ominaisuus3) | | |
+| [Itsearviointi](ominaisuus1) | Korkea | |
+| [Aihe-ehdotuksen lähetys](ominaisuus2) | Korkea | |
+| [Palautteet ohjaajilta](ominaisuus3) | Korkea | |
