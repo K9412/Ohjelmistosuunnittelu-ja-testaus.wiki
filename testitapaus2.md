@@ -6,7 +6,7 @@
 
 ### Testin kuvaus
 
-Viestin lähetys. JAMK-opinnäytetyöllä voi lähettää viestejä. Opiskelijat voivat lähettää viestejä ohjaajille sekä koulutusvastaaville ja ohjaajat sekä koulutusvastaavat voivat lähettää viestejä opiskelijoille. 
+Viestin lähetys. JAMK-opinnäytetyösivulla voi lähettää viestejä. Opiskelijat voivat lähettää viestejä ohjaajille sekä koulutusvastaaville ja ohjaajat sekä koulutusvastaavat voivat lähettää viestejä opiskelijoille. 
 
 ### Testin tavoite
 
