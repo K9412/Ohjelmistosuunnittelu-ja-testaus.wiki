@@ -113,4 +113,4 @@ Jusa Myrskog, JAMK opiskelija.
 | :-: | :-: | :-: |
 | [Itsearviointi](ominaisuus1) | | |
 | [Aihe-ehdotuksen lähetys](ominaisuus2) | | |
-| [Palautteet ohjaajilta](ominaisuus3| | |
+| [Palautteet ohjaajilta](ominaisuus3) | | |
