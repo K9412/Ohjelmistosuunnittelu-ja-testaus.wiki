@@ -13,8 +13,8 @@ Opiskelija voi lähettää JAMK-opinnäytetyö sivulla aihe-ehdotuksen. Aihe-ehd
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![Ehdotuksen lähetys](https://github.com/K9412/Ohjelmistosuunnittelu-ja-testaus/wiki/sivu3)
-![Ehdotus hyväksytty](https://github.com/K9412/Ohjelmistosuunnittelu-ja-testaus/wiki/sivu4)
+![](http://i.imgur.com/xnpH54u.png)
+![](http://i.imgur.com/hnZHKkH.png)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
