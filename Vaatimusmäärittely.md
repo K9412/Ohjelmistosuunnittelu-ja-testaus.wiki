@@ -121,6 +121,6 @@ Jusa Myrskog, JAMK opiskelija.
 
 | Testi |
 | :-: |
-| [Aihe-ehdotuken lähetystesti](testitapaus1) |
-| [t2](testitapaus2) |
+| [Aihe-ehdotuksen lähetys](testitapaus1) |
+| [Viestin lähetys](testitapaus2) |
 | [t3](testitapaus3) |
