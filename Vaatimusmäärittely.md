@@ -116,3 +116,11 @@ Jusa Myrskog, JAMK opiskelija.
 | [Itsearviointi](ominaisuus1) | Korkea | |
 | [Aihe-ehdotuksen lähetys](ominaisuus2) | Korkea | |
 | [Palautteet ohjaajilta](ominaisuus3) | Korkea | |
+
+## Testitapaukset
+
+| Testi |
+| :-: |
+| [t1](testitapaus1) |
+| [t2](testitapaus2) |
+| [t3](testitapaus3) |
