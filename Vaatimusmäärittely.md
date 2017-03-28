@@ -36,6 +36,10 @@ Jusa Myrskog, JAMK opiskelija.
 
 ![](http://i.imgur.com/BoS64Jk.png)
 
+## Touchpoint 
+
+![](http://i.imgur.com/7DoUXbY.png)
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
