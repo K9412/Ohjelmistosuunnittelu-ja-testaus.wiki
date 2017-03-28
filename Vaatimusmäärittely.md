@@ -106,6 +106,7 @@ Jusa Myrskog, JAMK opiskelija.
 | [Ensimmäinen aihe-ehdotus](sivu2) |
 | [Aihe-ehdotuksen tekeminen](sivu3) |
 | [Aihe-ehdotus hyväksytty](sivu4) |
+| [Opparin palautteet / yksityisviestit](sivu5) |
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
