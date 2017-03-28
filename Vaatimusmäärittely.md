@@ -56,6 +56,7 @@ Jusa Myrskog, JAMK opiskelija.
 | [Aihe-ehdotuksen lähetys](kayttotapaus1) |
 | [Opinnäytetyön uploadaus](kayttotapaus2) |
 | [Opinnäytetyön arviointi](kayttotapaus3) |
+| [Viestin lähetys](kayttotapaus4) |
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
