@@ -9,5 +9,5 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * K9412
-* Versionumero X.Y.Z
+* Versionumero 0.9
 * [Linkki vaatimusmäärittelyyn](https://github.com/K9412/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely)
