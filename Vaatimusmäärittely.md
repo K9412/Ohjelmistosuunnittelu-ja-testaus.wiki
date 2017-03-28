@@ -123,4 +123,4 @@ Jusa Myrskog, JAMK opiskelija.
 | :-: |
 | [Aihe-ehdotuksen lähetys](testitapaus1) |
 | [Viestin lähetys](testitapaus2) |
-| [t3](testitapaus3) |
+| [Opinnäytetyön uploadaus](testitapaus3) |
